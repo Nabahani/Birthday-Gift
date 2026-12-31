@@ -1,0 +1,179 @@
+.wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    min-height: 100vh;
+    animation: pageEnter 0.9s ease forwards;
+}
+
+.flex {
+    background: rgba(248, 240, 227, 0.04);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(248, 240, 227, 0.15);
+    border-radius: 15px;
+    padding: 25px;
+}
+
+@keyframes pageEnter {
+    from {
+        filter: blur(5px);
+        opacity: 0;
+        transform: scale(0.92) translateY(15px);
+    }
+
+    to {
+        filter: blur(0);
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+.container {
+    position: relative;
+    perspective: 1000px;
+    background: linear-gradient(#7a1c35, #4d0f20);
+    border: 1px solid var(--gold);
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 180px;
+    width: 300px;
+    margin: 2rem auto;
+}
+
+.envelope {
+    width: 260px;
+    height: 140px;
+    background-color: var(--ivory);
+    border-radius: 2px;
+    transition: transform 1s cubic-bezier(.22, 1, .36, 1);
+}
+
+.envelopeOpened .envelope {
+    z-index: 3;
+    animation: envelopeRise 2s cubic-bezier(.22, 1, .36, 1) 0.65s forwards;
+}
+
+@keyframes envelopeRise {
+    to {
+        transform: translateY(-12px);
+    }
+}
+
+.envelopeButton {
+    position: absolute;
+    width: 260px;
+    height: 80px;
+    top: 20px;
+    z-index: 2;
+    background-color: #7a1c35;
+    clip-path: polygon(0 0, 100% 0, 50% 100%);
+    transform-origin: top center;
+    transform: rotateX(0deg);
+    transition: transform 0.8s ease;
+    backface-visibility: visible;
+}
+
+.flapOpen {
+    animation: openFlap 1.8s ease-in-out forwards;
+}
+
+@keyframes openFlap {
+    from {
+        transform: rotateX(0deg);
+    }
+
+    to {
+        transform: rotateX(180deg);
+    }
+}
+
+.envelopeCircle {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: linear-gradient(90deg, var(--gold), #bb9f67);
+    z-index: 3;
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+}
+
+.sealDisappear {
+    animation: disappear 0.5s ease forwards;
+}
+
+@keyframes disappear {
+    to {
+        transform: translate(-50%, -50%) scale(0);
+        opacity: 0;
+    }
+}
+
+.transitionTrigger {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+    pointer-events: none;
+    animation: finishTransition 0.1s ease 1.8s forwards;
+}
+
+@keyframes finishTransition {
+    to {
+        opacity: 0;
+    }
+}
+
+.text {
+    color: var(--ivory);
+    font-size: 2.4rem;
+    font-family: var(--font-heading);
+    font-weight: 500;
+}
+
+.button {
+    background-color: transparent;
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    border-radius: 1.5rem;
+    padding: 15px 30px;
+    font-family: var(--font-body);
+    font-weight: 400;
+    margin-top: 2rem;
+    cursor: pointer;
+    transition: .3s ease;
+}
+
+.button:hover:not(:disabled) {
+    background-color: var(--gold);
+    color: var(--plum);
+    transform: translateY(-3px);
+}
+
+.button:disabled {
+    cursor: default;
+    opacity: 0.6;
+}
+
+@media (max-width: 768px) {
+    .text {
+        font-size: 1.4rem;
+        letter-spacing: 1px;
+        font-weight: 400;
+    }
+
+    .button {
+        padding: 10px 25px;
+        margin-top: 1.5rem;
+        font-size: 14px;
+    }
+
+    .flex {
+        padding: 20px;
+    }
+}

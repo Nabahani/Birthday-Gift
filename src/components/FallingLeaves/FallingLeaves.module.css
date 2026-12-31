@@ -1,0 +1,39 @@
+.fallingLeaves {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 5;
+}
+
+.fallingLeaves span {
+    position: absolute;
+    font-size: 10px;
+    animation: falling 8s linear infinite;
+}
+
+.leafShape {
+    display: block;
+    width: 18px;
+    height: 28px;
+    background: currentColor;
+    border-radius: 100% 0 100% 0;
+    transform: rotate(45deg);
+    box-shadow: 0 0 10px currentColor;
+}
+
+@keyframes falling {
+    from {
+        transform: translate(0, -40px) rotate(0deg);
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 1;
+    }
+
+    to {
+        transform: translate(var(--drift), 110vh) rotate(var(--rotate));
+        opacity: 0;
+    }
+}

@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --wine: #3b0a18;
+  --pink: #971b3e;
+  --deep: #1c040b;
+  --gold: #d9b878;
+  --ivory: #f8f0e3;
+  --plum: #201016;
+  --blush: #e8b4b8;
+  --font-body: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  --font-heading: 'Cormorant Garamond', serif;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  font-family: var(--font-body);
+  font-weight: 300;
+}
