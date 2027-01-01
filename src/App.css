@@ -78,13 +78,3 @@
   cursor: pointer;
   z-index: 2;
 }
-
-@media (max-width: 768px) {
-
-  .outline-btn {
-    top: 10px;
-    right: 10px;
-    font-size: 14px;
-  }
-
-}

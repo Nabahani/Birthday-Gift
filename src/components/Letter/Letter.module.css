@@ -99,12 +99,7 @@
 
 @media (max-width: 768px) {
     .title {
-        font-size: 1.5rem;
-    }
-
-    .myButton {
-        padding: 10px 25px;
-        font-size: 14px;
+        font-size: 1.7rem;
     }
 
     .letter {
@@ -112,7 +107,7 @@
     }
 
     .text {
-        font-size: 0.95rem;
+        font-size: 1rem;
         margin-bottom: 1.1rem;
     }
 }

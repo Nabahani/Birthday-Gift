@@ -163,35 +163,32 @@
 
 @media (max-width: 768px) {
     .title {
-        font-size: 1.4rem;
-        margin-top: .7rem;
+        font-size: 1.7rem;
+        margin-top: 1.5rem;
     }
 
     .subtitle {
-        font-size: .8rem;
+        font-size: .9rem;
         margin: 1.5rem 0;
     }
 
     .wishes {
-        gap: 12px;
+        gap: 15px;
         max-width: 440px;
     }
 
     .wish {
-        width: 200px;
-        min-height: 125px;
+        width: 230px;
+        min-height: 150px;
         padding: 12px;
+        border-radius: 130px 130px 14px 14px;
     }
 
     .wish b {
-        font-size: 1rem;
+        font-size: 1.1rem;
     }
 
     .wishText {
-        font-size: .75rem;
-    }
-
-    .myButton {
-        font-size: 15px;
+        font-size: .85rem;
     }
 }
